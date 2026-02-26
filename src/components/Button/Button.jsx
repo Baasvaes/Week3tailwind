@@ -3,7 +3,7 @@
 
 function Button({ label, variant = "secondary" }) {
     // Shared styles for all buttons
-    const base = "mt-auto w-fit rounded px-6 py-3.5 text-base font-medium cursor-pointer border-none transition-colors duration-200";
+    const base = "mt-auto w-fit rounded-lg px-6 py-3.5 text-base font-medium cursor-pointer border-none transition-colors duration-200";
 
     // Variant-specific colours — each class maps to a component token in index.css
     const variants = {
@@ -14,7 +14,7 @@ function Button({ label, variant = "secondary" }) {
     return (
         <button className={`${base} ${variants[variant]}`}>
             {label}
-        </button>
+        </button> 
     );
 }
 
