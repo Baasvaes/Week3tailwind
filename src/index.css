@@ -44,7 +44,7 @@
   /* ── Semantic — purpose-based, reference primitives ──
    * These are the tokens you use in components.
    * e.g. --color-surface → bg-surface, --color-text-primary → text-text-primary */
-  --color-surface:        var(--color-cream-500);
+  --color-surface:        var(--color-gray-700);
   --color-card:           var(--color-cream-50);
   --color-text-primary:   var(--color-ink);
   --color-text-muted:     var(--color-ink-50);
